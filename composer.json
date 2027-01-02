@@ -13,7 +13,7 @@
     "twig/twig": "^3.27.0"
   },
   "require-dev": {
-    "wyrihaximus/makefiles": "^0.16.4",
+    "wyrihaximus/makefiles": "^0.17.0",
     "wyrihaximus/test-utilities": "^14.10.0"
   },
   "autoload": {
